@@ -1,0 +1,37 @@
+{
+  "author": "Zain ul Abedin Baig (Techzimmo)",
+  "bin": {
+    "mcp-woocommerce": "bin/mcp-woocommerce.js"
+  },
+  "description": "Read-only MCP server that lets AI assistants safely read a WooCommerce store: products, orders, stock and sales summaries.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://techzimmo.co.uk",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "woocommerce",
+    "wordpress",
+    "ecommerce",
+    "ai",
+    "claude",
+    "cursor"
+  ],
+  "license": "MIT",
+  "main": "src/index.js",
+  "name": "mcp-woocommerce",
+  "scripts": {
+    "demo": "node bin/mcp-woocommerce.js --demo",
+    "start": "node bin/mcp-woocommerce.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
