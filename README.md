@@ -1,6 +1,6 @@
 # mcp-woocommerce
 
-[![M8ven Score](https://m8ven.ai/badge/mcp/zainulabedinbaig/mcp-woocommerce)](https://m8ven.ai/mcp/zainulabedinbaig/mcp-woocommerce?s=readme)
+[![M8ven Score](https://m8ven.ai/badge/mcp/zainulabedinbaig-mcp-woocommerce-wkuyyj?v=7ebd1846e56c7ec6ab585ec9b80601cf)](https://m8ven.ai/mcp/zainulabedinbaig-mcp-woocommerce-wkuyyj?s=readme)
 
 **Ask your WooCommerce store questions. Get real answers.**
 
