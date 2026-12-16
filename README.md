@@ -1,5 +1,7 @@
 # mcp-woocommerce
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/zainulabedinbaig/mcp-woocommerce)](https://m8ven.ai/mcp/zainulabedinbaig/mcp-woocommerce?s=readme)
+
 **Ask your WooCommerce store questions. Get real answers.**
 
 `mcp-woocommerce` is a read-only [Model Context Protocol](https://modelcontextprotocol.io) server that connects AI assistants like Claude and Cursor to a WooCommerce store. Ask "what sold this week?", "what is about to run out of stock?" or "show me today's orders" and the assistant reads the store directly, instead of you digging through wp-admin.
