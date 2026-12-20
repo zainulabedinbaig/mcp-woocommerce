@@ -79,6 +79,27 @@ Restart the client, then ask something like:
 - "Show me the latest processing orders."
 - "Find the candle product and tell me its stock level."
 
+### VS Code (demo store)
+
+Open the Command Palette and run **MCP: Open User Configuration**. Alternatively, use `.vscode/mcp.json` in your workspace. If you already have a `servers` object, add just the `woocommerce-demo` entry to it.
+
+```json
+{
+  "servers": {
+    "woocommerce-demo": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/absolute/path/to/mcp-woocommerce/bin/mcp-woocommerce.js",
+        "--demo"
+      ]
+    }
+  }
+}
+```
+
+Replace the first argument with the absolute path to the script in your clone. Keep `--demo` to use the read-only sample store without credentials. Start the server from the configuration editor, then ask for one product with `list_products` and a limit of 1.
+
 ## Tools
 
 | Tool | What it does | Arguments |
