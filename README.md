@@ -17,12 +17,6 @@ Store owners live in wp-admin: checking orders, watching stock, working out whet
 No store, no keys, no signup. Demo mode ships with a realistic sample store:
 
 ```bash
-npx mcp-woocommerce --demo
-```
-
-Or from a clone:
-
-```bash
 git clone https://github.com/zainulabedinbaig/mcp-woocommerce.git
 cd mcp-woocommerce
 npm run demo
@@ -44,8 +38,8 @@ Add this to `claude_desktop_config.json`:
 {
   "mcpServers": {
     "woocommerce": {
-      "command": "npx",
-      "args": ["-y", "mcp-woocommerce"],
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-woocommerce/bin/mcp-woocommerce.js"],
       "env": {
         "WOO_STORE_URL": "https://your-store.example.com",
         "WOO_CONSUMER_KEY": "ck_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
@@ -56,7 +50,7 @@ Add this to `claude_desktop_config.json`:
 }
 ```
 
-For the demo store instead, use `"args": ["-y", "mcp-woocommerce", "--demo"]` and drop the `env` block.
+For the demo store instead, add `"--demo"` to the `args` list and drop the `env` block.
 
 ### Cursor
 
@@ -66,8 +60,8 @@ Add this to `.cursor/mcp.json` in your project, or to your global Cursor MCP set
 {
   "mcpServers": {
     "woocommerce": {
-      "command": "npx",
-      "args": ["-y", "mcp-woocommerce"],
+      "command": "node",
+      "args": ["/absolute/path/to/mcp-woocommerce/bin/mcp-woocommerce.js"],
       "env": {
         "WOO_STORE_URL": "https://your-store.example.com",
         "WOO_CONSUMER_KEY": "ck_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
